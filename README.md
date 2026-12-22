@@ -12,6 +12,8 @@ Most of my work lives in private repos. Here's some of what's in them.
 
 A Windows kernel driver in C. It walks the page tables itself, caches translations, and reads and writes physical memory directly.
 
+<img src="assets/serials.svg" width="100%" alt="A driver chip loads and the serial numbers of a PC's parts change">
+
 ### authcore
 
 License auth for C++ tools. You include one header, and it handles signed logins, hardware IDs and file downloads. A TypeScript dashboard manages keys, sessions and blacklists.
