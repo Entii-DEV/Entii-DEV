@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Entii, spelled in colored triangles that dissolve into wireframe">
+<img src="assets/hero.svg" width="100%" alt="Entii, drawn as a triangle mesh that fills with color">
 
 ### Hi, I'm Entii. I write C++, from the Windows kernel up.
 
